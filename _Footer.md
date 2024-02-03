@@ -1,1 +1,1 @@
-[sequelize-graphql](https://www.npmjs.com/package/@sequelize-graphql/core)
+[sequelize-graphql on npm](https://www.npmjs.com/package/@sequelize-graphql/core)

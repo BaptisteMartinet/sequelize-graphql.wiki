@@ -1,4 +1,4 @@
-As you may have seen, `sequelize-graphql` has a couple peer depencies (i.e Needed libraries that do not come included with sequelize-graphql).  
+As you may have seen, `sequelize-graphql` has a couple peer depencies (i.e Needed libraries that do not come included).  
 Here is a quick breakdown for the curious:
 
 * [sequelize](https://www.npmjs.com/package/sequelize) is one of the most well known/robust Nodejs ORM.

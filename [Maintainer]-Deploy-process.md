@@ -1,4 +1,3 @@
 - `npm version patch|minor|major`
-- `git push`
-- `git push --tags`
+- `git push --follow-tags`
 - Draft a new release on GitHub
